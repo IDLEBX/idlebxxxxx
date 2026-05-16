@@ -1,0 +1,8 @@
+{
+  "name": "Syper idleb x",
+  "description": "متجر إلكتروني متكامل يدعم الدفع عبر شام كاش مع لوحة تحكم سرية وتكامل واسع مع بوت تيليجرام للإشعارات والتحكم.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

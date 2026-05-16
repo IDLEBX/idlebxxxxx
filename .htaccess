@@ -1,0 +1,14 @@
+# حماية الملفات الحساسة ومنع الوصول المباشر للمجلدات
+Options -Indexes
+
+# منع الوصول لملف قاعدة البيانات والملفات البرمجية
+<FilesMatch "\.(sqlite|php|env|json|ts|tsx)$">
+    Order allow,deny
+    Deny from all
+</FilesMatch>
+
+# السماح فقط بالوصول لصور المنتجات والمرفقات
+<Directory "uploads">
+    AllowOverride None
+    Options -Indexes
+</FilesMatch>
